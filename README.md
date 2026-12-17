@@ -17,10 +17,6 @@
   <img src="https://img.shields.io/badge/Docker-Cloud_Run-2496ED?logo=docker&logoColor=white" alt="Docker on Google Cloud Run">
 </p>
 
-<p align="center">
-  <img src="screenshots/01-home.png" width="720" alt="Landing page with the Manual and Drop & Classify options">
-</p>
-
 > [!NOTE]
 > This repository is a **showcase**. The source code, trained model and notebooks are kept private. Recruiters and interviewers can request access.
 
